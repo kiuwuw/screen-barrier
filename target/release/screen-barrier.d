@@ -1,0 +1,1 @@
+d:\Projekan\ Ai\screen-barrier\target\release\screen-barrier.exe: d:\Projekan\ Ai\screen-barrier\src\config.rs d:\Projekan\ Ai\screen-barrier\src\hook.rs d:\Projekan\ Ai\screen-barrier\src\main.rs d:\Projekan\ Ai\screen-barrier\src\monitors.rs d:\Projekan\ Ai\screen-barrier\src\overlay.rs d:\Projekan\ Ai\screen-barrier\src\tray.rs
